@@ -1,7 +1,7 @@
 {
   "name": "saver-verifier",
-  "version": "1.0.2",
-  "description": "Source-backed claim checks. Every paid check requires displaying 0.20 USDC and the full Base recipient, then an explicit user yes; standing budgets do not replace confirmation.",
+  "version": "1.1.0",
+  "description": "Read existing SAVER verification reports. Trace each finding to its cited source and explain the recorded verdict and limits.",
   "author": {
     "name": "SAVER-SI",
     "url": "https://github.com/SAVER-SI"
@@ -10,13 +10,12 @@
   "repository": "https://github.com/SAVER-SI/saver-verifier",
   "license": "Apache-2.0",
   "keywords": [
-    "fact-checking",
-    "claim-verification",
-    "source-verification",
     "research",
-    "x402"
+    "evidence",
+    "citations",
+    "report-reader"
   ],
-  "documentationUrl": "https://github.com/SAVER-SI/saver-verifier/blob/release/claude-plugin-1.0.1/README.md",
+  "documentationUrl": "https://github.com/SAVER-SI/saver-verifier/blob/release/claude-report-reader-1.1.0/README.md",
   "supportUrl": "https://github.com/SAVER-SI/saver-verifier/issues",
   "privacyPolicyUrl": "https://saververify.com/privacy/",
   "termsOfServiceUrl": "https://saververify.com/terms/"
