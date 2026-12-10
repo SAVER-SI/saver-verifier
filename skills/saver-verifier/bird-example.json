@@ -1,0 +1,21 @@
+{
+  "claim": "The coastal survey counted 80 adult birds in May.",
+  "status": "contradicted",
+  "explanation": "The May total includes birds of all ages.",
+  "evidence": [
+    {
+      "id": "e1",
+      "text": "The May table records 80 birds in total and 52 adults.",
+      "relation": "contradicts",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Example coastal bird survey, May count table"
+    }
+  ]
+}

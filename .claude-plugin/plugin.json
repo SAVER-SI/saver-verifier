@@ -1,22 +1,14 @@
 {
   "name": "saver-verifier",
-  "version": "1.1.0",
-  "description": "Read existing SAVER verification reports. Trace each finding to its cited source and explain the recorded verdict and limits.",
+  "version": "1.1.1",
+  "description": "Read an existing SAVER report and trace its findings to cited sources.",
   "author": {
-    "name": "SAVER-SI",
-    "url": "https://github.com/SAVER-SI"
+    "name": "SAVER-SI"
   },
-  "homepage": "https://saververify.com",
-  "repository": "https://github.com/SAVER-SI/saver-verifier",
   "license": "Apache-2.0",
   "keywords": [
     "research",
     "evidence",
-    "citations",
-    "report-reader"
-  ],
-  "documentationUrl": "https://github.com/SAVER-SI/saver-verifier/blob/release/claude-report-reader-1.1.0/README.md",
-  "supportUrl": "https://github.com/SAVER-SI/saver-verifier/issues",
-  "privacyPolicyUrl": "https://saververify.com/privacy/",
-  "termsOfServiceUrl": "https://saververify.com/terms/"
+    "citations"
+  ]
 }
