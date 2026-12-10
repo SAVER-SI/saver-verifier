@@ -130,7 +130,15 @@ The [research checkpoint](docs/research-report-review.md#optional-local-report-e
 
 Catalogue display label: **SAVER Verifier Fact Checking**. Canonical routes, response versions and payment terms are documented in the manifest.
 
-## Claude Code plugin
+## Claude directory
+
+**Published on 10 December 2026.** Saver Verifier v1.1.1 is listed in Claude Code, Cowork, and Claude apps. Search for **Saver Verifier** by **SAVER-SI** in the directory.
+
+The directory plugin reads existing SAVER reports, connects findings to cited sources, and identifies missing or ambiguous source references. It includes a fictional demonstration and works with reports supplied by the user. The paid API generates new verifications over x402 at 0.20 USDC per completed check.
+
+[Source for the published v1.1.1 release](https://github.com/SAVER-SI/saver-verifier/tree/3cf9a9bb7f56265c6fc84d896687a0b00ccf4ec0) · [Privacy notice](https://saververify.com/privacy/) · [Service terms](https://saververify.com/terms/).
+
+## SAVER-managed Claude Code marketplace
 
 The SAVER-managed `saver-tools` marketplace packages the existing skill for Claude Code:
 
@@ -141,7 +149,7 @@ The SAVER-managed `saver-tools` marketplace packages the existing skill for Clau
 
 After installation, the skill is available as `/saver-verifier:saver-verifier`. Installation adds instructions, not a funded wallet or permission to spend. An existing authorized x402 wallet is required. Before every charge, the Claude plugin displays 0.20 USDC and the full Base recipient and waits for a separate explicit yes. A standing cap does not replace that confirmation. Without wallet capability or confirmation, use the free contract/examples. [Setup, costs and limitations](docs/claude-code-plugin.md).
 
-Claude plugin version 1.0.3 is a separate, commit-pinned distribution with per-charge confirmation. The general agent skill source is 1.1.2, with its existing bounded-policy option; the API contract remains 1.2.2. This is a SAVER-managed marketplace; no Anthropic directory approval or endorsement is claimed.
+Claude plugin version 1.0.3 is a separate, commit-pinned distribution with per-charge confirmation. The general agent skill source is 1.1.2, with its existing bounded-policy option; the API contract remains 1.2.2. These installation commands select the SAVER-managed marketplace distribution.
 
 ## OpenAI directory status
 
@@ -150,18 +158,5 @@ Not submitted. OpenAI supports importing skill packages, but its current directo
 ## Result validation
 
 The reference client validates every required v2 result field, unique IDs, evidence-to-source links and HTTP(S) source URLs. Supported, contradicted and mixed verdicts require the corresponding linked findings; valid empty-evidence abstentions remain supported. A valid payment receipt does not make a malformed assessment valid. Validation failure never authorizes a replacement payment.
-
-## Official Anthropic directory submission
-
-Submitted for review on **25 October 2026**, as reported by the operator. **Approval and publication have not been confirmed.** Submission does not imply Anthropic endorsement or partnership.
-
-The submitted candidate is Claude plugin **1.0.2**, from `SAVER-SI/saver-verifier`, repository root on `release/claude-plugin-1.0.1`, commit `33c25f1784a1de2cb8ab956a38d789cdd36677b5`. The branch name is retained for the existing submission; the manifest carries version 1.0.2. The package contains the manifest, SAVER icon, skill, README and license, with no bundled executable clients, install dependencies or MCP server. Portal source validation passed; its four link-field notices are informational directory metadata warnings.
-
-The existing `saver-tools` marketplace remains separately pinned to plugin **1.0.3** at `ca21da30e1395fc6951a33fec9664c639e49185f`. The directory candidate has not silently replaced that installed distribution. Both retain a separate explicit user yes before each payment. The general agent skill is versioned separately from API contract 1.2.2.
-
-[Privacy notice](https://saververify.com/privacy/) · [Service terms](https://saververify.com/terms/) · Contact: [rjp.saver@gmail.com](mailto:rjp.saver@gmail.com).
-
-No additional submission or follow-up is needed while this review is pending. Record a confirmed review result before advertising directory availability.
-
 
 Authorization retries are bounded to one provider attempt per authorization; free result recovery remains available. See [x402 integration](docs/x402.md#authorization-retries-and-payment-envelope-limits) for retry behavior and payment-header limits.
