@@ -122,6 +122,14 @@ Public documentation and examples are Apache-2.0 licensed. The skill artifact is
 
 [Source review of the three paid examples](docs/example-source-review.md): primary-source checks, record consistency and limits of what the demonstrations establish.
 
+### External x402 challenge check
+
+On 15 December 2026, an external reviewer reported that one unpaid POST to `/v2/verify` passed all 8 checks applied to its response using x402-conformance 1.7.0. The checks covered the HTTP 402 response, the decoded v2 payment requirements and the Bazaar discovery schema. The suite defines 85 checks in total.
+
+This check did not send a payment or test settlement, paid verification results, clients or facilitators. The report was shared privately. No certification, endorsement or customer adoption is claimed.
+
+The [unsigned inspector](examples/verify-agent.mjs) can be used to inspect the live challenge without authorizing a payment.
+
 ## Include a selected-claim assessment in a report
 
 The [research checkpoint](docs/research-report-review.md#optional-local-report-export) can export a saved v2 assessment as Markdown with clickable source references and tool attribution. Formatting is local and free; it does not publish the report or start another paid verification. The assessment covers one selected claim.
